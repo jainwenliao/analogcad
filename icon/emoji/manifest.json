@@ -1,0 +1,1262 @@
+[
+  {
+    "slug": "monkey-face",
+    "name": "猴脸",
+    "emoji": "🐵",
+    "category": "animals-nature",
+    "file": "emoji/monkey-face.png"
+  },
+  {
+    "slug": "monkey",
+    "name": "猴子",
+    "emoji": "🐒",
+    "category": "animals-nature",
+    "file": "emoji/monkey.png"
+  },
+  {
+    "slug": "gorilla",
+    "name": "大猩猩",
+    "emoji": "🦍",
+    "category": "animals-nature",
+    "file": "emoji/gorilla.png"
+  },
+  {
+    "slug": "orangutan",
+    "name": "红毛猩猩",
+    "emoji": "🦧",
+    "category": "animals-nature",
+    "file": "emoji/orangutan.png"
+  },
+  {
+    "slug": "dog-face",
+    "name": "狗脸",
+    "emoji": "🐶",
+    "category": "animals-nature",
+    "file": "emoji/dog-face.png"
+  },
+  {
+    "slug": "dog",
+    "name": "狗",
+    "emoji": "🐕",
+    "category": "animals-nature",
+    "file": "emoji/dog.png"
+  },
+  {
+    "slug": "guide-dog",
+    "name": "导盲犬",
+    "emoji": "🦮",
+    "category": "animals-nature",
+    "file": "emoji/guide-dog.png"
+  },
+  {
+    "slug": "service-dog",
+    "name": "服务犬",
+    "emoji": "🐕‍🦺",
+    "category": "animals-nature",
+    "file": "emoji/service-dog.png"
+  },
+  {
+    "slug": "poodle",
+    "name": "贵宾犬",
+    "emoji": "🐩",
+    "category": "animals-nature",
+    "file": "emoji/poodle.png"
+  },
+  {
+    "slug": "wolf",
+    "name": "狼脸",
+    "emoji": "🐺",
+    "category": "animals-nature",
+    "file": "emoji/wolf.png"
+  },
+  {
+    "slug": "fox",
+    "name": "狐狸脸",
+    "emoji": "🦊",
+    "category": "animals-nature",
+    "file": "emoji/fox.png"
+  },
+  {
+    "slug": "raccoon",
+    "name": "浣熊",
+    "emoji": "🦝",
+    "category": "animals-nature",
+    "file": "emoji/raccoon.png"
+  },
+  {
+    "slug": "cat-face",
+    "name": "猫脸",
+    "emoji": "🐱",
+    "category": "animals-nature",
+    "file": "emoji/cat-face.png"
+  },
+  {
+    "slug": "cat",
+    "name": "猫",
+    "emoji": "🐈",
+    "category": "animals-nature",
+    "file": "emoji/cat.png"
+  },
+  {
+    "slug": "black-cat",
+    "name": "黑猫",
+    "emoji": "🐈‍⬛️",
+    "category": "animals-nature",
+    "file": "emoji/black-cat.png"
+  },
+  {
+    "slug": "lion",
+    "name": "狮子脸",
+    "emoji": "🦁",
+    "category": "animals-nature",
+    "file": "emoji/lion.png"
+  },
+  {
+    "slug": "tiger-face",
+    "name": "老虎脸",
+    "emoji": "🐯",
+    "category": "animals-nature",
+    "file": "emoji/tiger-face.png"
+  },
+  {
+    "slug": "tiger",
+    "name": "老虎",
+    "emoji": "🐅",
+    "category": "animals-nature",
+    "file": "emoji/tiger.png"
+  },
+  {
+    "slug": "leopard",
+    "name": "豹子",
+    "emoji": "🐆",
+    "category": "animals-nature",
+    "file": "emoji/leopard.png"
+  },
+  {
+    "slug": "horse-face",
+    "name": "马脸",
+    "emoji": "🐴",
+    "category": "animals-nature",
+    "file": "emoji/horse-face.png"
+  },
+  {
+    "slug": "moose",
+    "name": "驼鹿",
+    "emoji": "🫎",
+    "category": "animals-nature",
+    "file": "emoji/moose.png"
+  },
+  {
+    "slug": "donkey",
+    "name": "驴",
+    "emoji": "🫏",
+    "category": "animals-nature",
+    "file": "emoji/donkey.png"
+  },
+  {
+    "slug": "horse",
+    "name": "马",
+    "emoji": "🐎",
+    "category": "animals-nature",
+    "file": "emoji/horse.png"
+  },
+  {
+    "slug": "unicorn",
+    "name": "独角兽",
+    "emoji": "🦄",
+    "category": "animals-nature",
+    "file": "emoji/unicorn.png"
+  },
+  {
+    "slug": "zebra",
+    "name": "斑马",
+    "emoji": "🦓",
+    "category": "animals-nature",
+    "file": "emoji/zebra.png"
+  },
+  {
+    "slug": "deer",
+    "name": "鹿",
+    "emoji": "🦌",
+    "category": "animals-nature",
+    "file": "emoji/deer.png"
+  },
+  {
+    "slug": "bison",
+    "name": "野牛",
+    "emoji": "🦬",
+    "category": "animals-nature",
+    "file": "emoji/bison.png"
+  },
+  {
+    "slug": "cow-face",
+    "name": "牛头",
+    "emoji": "🐮",
+    "category": "animals-nature",
+    "file": "emoji/cow-face.png"
+  },
+  {
+    "slug": "ox",
+    "name": "公牛",
+    "emoji": "🐂",
+    "category": "animals-nature",
+    "file": "emoji/ox.png"
+  },
+  {
+    "slug": "water-buffalo",
+    "name": "水牛",
+    "emoji": "🐃",
+    "category": "animals-nature",
+    "file": "emoji/water-buffalo.png"
+  },
+  {
+    "slug": "cow",
+    "name": "奶牛",
+    "emoji": "🐄",
+    "category": "animals-nature",
+    "file": "emoji/cow.png"
+  },
+  {
+    "slug": "pig-face",
+    "name": "猪头",
+    "emoji": "🐷",
+    "category": "animals-nature",
+    "file": "emoji/pig-face.png"
+  },
+  {
+    "slug": "pig",
+    "name": "猪",
+    "emoji": "🐖",
+    "category": "animals-nature",
+    "file": "emoji/pig.png"
+  },
+  {
+    "slug": "boar",
+    "name": "野猪",
+    "emoji": "🐗",
+    "category": "animals-nature",
+    "file": "emoji/boar.png"
+  },
+  {
+    "slug": "pig-nose",
+    "name": "猪鼻子",
+    "emoji": "🐽",
+    "category": "animals-nature",
+    "file": "emoji/pig-nose.png"
+  },
+  {
+    "slug": "ram",
+    "name": "公羊",
+    "emoji": "🐏",
+    "category": "animals-nature",
+    "file": "emoji/ram.png"
+  },
+  {
+    "slug": "ewe",
+    "name": "母羊",
+    "emoji": "🐑",
+    "category": "animals-nature",
+    "file": "emoji/ewe.png"
+  },
+  {
+    "slug": "goat",
+    "name": "山羊",
+    "emoji": "🐐",
+    "category": "animals-nature",
+    "file": "emoji/goat.png"
+  },
+  {
+    "slug": "camel",
+    "name": "单峰骆驼",
+    "emoji": "🐪",
+    "category": "animals-nature",
+    "file": "emoji/camel.png"
+  },
+  {
+    "slug": "two-hump-camel",
+    "name": "双峰骆驼",
+    "emoji": "🐫",
+    "category": "animals-nature",
+    "file": "emoji/two-hump-camel.png"
+  },
+  {
+    "slug": "llama",
+    "name": "羊驼",
+    "emoji": "🦙",
+    "category": "animals-nature",
+    "file": "emoji/llama.png"
+  },
+  {
+    "slug": "giraffe",
+    "name": "长颈鹿",
+    "emoji": "🦒",
+    "category": "animals-nature",
+    "file": "emoji/giraffe.png"
+  },
+  {
+    "slug": "elephant",
+    "name": "大象",
+    "emoji": "🐘",
+    "category": "animals-nature",
+    "file": "emoji/elephant.png"
+  },
+  {
+    "slug": "mammoth",
+    "name": "猛犸象",
+    "emoji": "🦣",
+    "category": "animals-nature",
+    "file": "emoji/mammoth.png"
+  },
+  {
+    "slug": "rhinoceros",
+    "name": "犀牛",
+    "emoji": "🦏",
+    "category": "animals-nature",
+    "file": "emoji/rhinoceros.png"
+  },
+  {
+    "slug": "hippopotamus",
+    "name": "河马",
+    "emoji": "🦛",
+    "category": "animals-nature",
+    "file": "emoji/hippopotamus.png"
+  },
+  {
+    "slug": "mouse-face",
+    "name": "老鼠",
+    "emoji": "🐭",
+    "category": "animals-nature",
+    "file": "emoji/mouse-face.png"
+  },
+  {
+    "slug": "mouse",
+    "name": "老鼠",
+    "emoji": "🐁",
+    "category": "animals-nature",
+    "file": "emoji/mouse.png"
+  },
+  {
+    "slug": "rat",
+    "name": "大老鼠",
+    "emoji": "🐀",
+    "category": "animals-nature",
+    "file": "emoji/rat.png"
+  },
+  {
+    "slug": "hamster",
+    "name": "仓鼠",
+    "emoji": "🐹",
+    "category": "animals-nature",
+    "file": "emoji/hamster.png"
+  },
+  {
+    "slug": "rabbit-face",
+    "name": "兔子脸",
+    "emoji": "🐰",
+    "category": "animals-nature",
+    "file": "emoji/rabbit-face.png"
+  },
+  {
+    "slug": "rabbit",
+    "name": "兔子",
+    "emoji": "🐇",
+    "category": "animals-nature",
+    "file": "emoji/rabbit.png"
+  },
+  {
+    "slug": "chipmunk",
+    "name": "花栗鼠",
+    "emoji": "🐿️",
+    "category": "animals-nature",
+    "file": "emoji/chipmunk.png"
+  },
+  {
+    "slug": "beaver",
+    "name": "河狸",
+    "emoji": "🦫",
+    "category": "animals-nature",
+    "file": "emoji/beaver.png"
+  },
+  {
+    "slug": "hedgehog",
+    "name": "刺猬",
+    "emoji": "🦔",
+    "category": "animals-nature",
+    "file": "emoji/hedgehog.png"
+  },
+  {
+    "slug": "bat",
+    "name": "蝙蝠",
+    "emoji": "🦇",
+    "category": "animals-nature",
+    "file": "emoji/bat.png"
+  },
+  {
+    "slug": "bear",
+    "name": "熊脸",
+    "emoji": "🐻",
+    "category": "animals-nature",
+    "file": "emoji/bear.png"
+  },
+  {
+    "slug": "polar-bear",
+    "name": "北极熊",
+    "emoji": "🐻‍❄️",
+    "category": "animals-nature",
+    "file": "emoji/polar-bear.png"
+  },
+  {
+    "slug": "koala",
+    "name": "考拉",
+    "emoji": "🐨",
+    "category": "animals-nature",
+    "file": "emoji/koala.png"
+  },
+  {
+    "slug": "panda",
+    "name": "熊猫",
+    "emoji": "🐼",
+    "category": "animals-nature",
+    "file": "emoji/panda.png"
+  },
+  {
+    "slug": "sloth",
+    "name": "树懒",
+    "emoji": "🦥",
+    "category": "animals-nature",
+    "file": "emoji/sloth.png"
+  },
+  {
+    "slug": "otter",
+    "name": "水獭",
+    "emoji": "🦦",
+    "category": "animals-nature",
+    "file": "emoji/otter.png"
+  },
+  {
+    "slug": "skunk",
+    "name": "臭鼬",
+    "emoji": "🦨",
+    "category": "animals-nature",
+    "file": "emoji/skunk.png"
+  },
+  {
+    "slug": "kangaroo",
+    "name": "袋鼠",
+    "emoji": "🦘",
+    "category": "animals-nature",
+    "file": "emoji/kangaroo.png"
+  },
+  {
+    "slug": "badger",
+    "name": "獾",
+    "emoji": "🦡",
+    "category": "animals-nature",
+    "file": "emoji/badger.png"
+  },
+  {
+    "slug": "paw-prints",
+    "name": "动物脚印",
+    "emoji": "🐾",
+    "category": "animals-nature",
+    "file": "emoji/paw-prints.png"
+  },
+  {
+    "slug": "turkey",
+    "name": "火鸡",
+    "emoji": "🦃",
+    "category": "animals-nature",
+    "file": "emoji/turkey.png"
+  },
+  {
+    "slug": "chicken",
+    "name": "鸡",
+    "emoji": "🐔",
+    "category": "animals-nature",
+    "file": "emoji/chicken.png"
+  },
+  {
+    "slug": "rooster",
+    "name": "公鸡",
+    "emoji": "🐓",
+    "category": "animals-nature",
+    "file": "emoji/rooster.png"
+  },
+  {
+    "slug": "hatching-chick",
+    "name": "破壳小鸡",
+    "emoji": "🐣",
+    "category": "animals-nature",
+    "file": "emoji/hatching-chick.png"
+  },
+  {
+    "slug": "baby-chick",
+    "name": "小鸡",
+    "emoji": "🐤",
+    "category": "animals-nature",
+    "file": "emoji/baby-chick.png"
+  },
+  {
+    "slug": "front-facing-baby-chick",
+    "name": "正面小鸡",
+    "emoji": "🐥",
+    "category": "animals-nature",
+    "file": "emoji/front-facing-baby-chick.png"
+  },
+  {
+    "slug": "bird",
+    "name": "鸟",
+    "emoji": "🐦",
+    "category": "animals-nature",
+    "file": "emoji/bird.png"
+  },
+  {
+    "slug": "penguin",
+    "name": "企鹅",
+    "emoji": "🐧",
+    "category": "animals-nature",
+    "file": "emoji/penguin.png"
+  },
+  {
+    "slug": "dove",
+    "name": "和平鸽",
+    "emoji": "🕊️",
+    "category": "animals-nature",
+    "file": "emoji/dove.png"
+  },
+  {
+    "slug": "eagle",
+    "name": "鹰",
+    "emoji": "🦅",
+    "category": "animals-nature",
+    "file": "emoji/eagle.png"
+  },
+  {
+    "slug": "duck",
+    "name": "鸭子",
+    "emoji": "🦆",
+    "category": "animals-nature",
+    "file": "emoji/duck.png"
+  },
+  {
+    "slug": "swan",
+    "name": "天鹅",
+    "emoji": "🦢",
+    "category": "animals-nature",
+    "file": "emoji/swan.png"
+  },
+  {
+    "slug": "owl",
+    "name": "猫头鹰",
+    "emoji": "🦉",
+    "category": "animals-nature",
+    "file": "emoji/owl.png"
+  },
+  {
+    "slug": "dodo",
+    "name": "渡渡鸟",
+    "emoji": "🦤",
+    "category": "animals-nature",
+    "file": "emoji/dodo.png"
+  },
+  {
+    "slug": "feather",
+    "name": "羽毛",
+    "emoji": "🪶",
+    "category": "animals-nature",
+    "file": "emoji/feather.png"
+  },
+  {
+    "slug": "flamingo",
+    "name": "火烈鸟",
+    "emoji": "🦩",
+    "category": "animals-nature",
+    "file": "emoji/flamingo.png"
+  },
+  {
+    "slug": "peacock",
+    "name": "孔雀",
+    "emoji": "🦚",
+    "category": "animals-nature",
+    "file": "emoji/peacock.png"
+  },
+  {
+    "slug": "parrot",
+    "name": "鹦鹉",
+    "emoji": "🦜",
+    "category": "animals-nature",
+    "file": "emoji/parrot.png"
+  },
+  {
+    "slug": "wing",
+    "name": "翅膀",
+    "emoji": "🪽",
+    "category": "animals-nature",
+    "file": "emoji/wing.png"
+  },
+  {
+    "slug": "black-bird",
+    "name": "黑鸟",
+    "emoji": "🐦‍⬛️",
+    "category": "animals-nature",
+    "file": "emoji/black-bird.png"
+  },
+  {
+    "slug": "goose",
+    "name": "鹅",
+    "emoji": "🪿",
+    "category": "animals-nature",
+    "file": "emoji/goose.png"
+  },
+  {
+    "slug": "phoenix",
+    "name": "凤凰",
+    "emoji": "🐦‍🔥",
+    "category": "animals-nature",
+    "file": "emoji/phoenix.png"
+  },
+  {
+    "slug": "frog",
+    "name": "青蛙",
+    "emoji": "🐸",
+    "category": "animals-nature",
+    "file": "emoji/frog.png"
+  },
+  {
+    "slug": "crocodile",
+    "name": "鳄鱼",
+    "emoji": "🐊",
+    "category": "animals-nature",
+    "file": "emoji/crocodile.png"
+  },
+  {
+    "slug": "turtle",
+    "name": "乌龟",
+    "emoji": "🐢",
+    "category": "animals-nature",
+    "file": "emoji/turtle.png"
+  },
+  {
+    "slug": "lizard",
+    "name": "蜥蜴",
+    "emoji": "🦎",
+    "category": "animals-nature",
+    "file": "emoji/lizard.png"
+  },
+  {
+    "slug": "snake",
+    "name": "蛇",
+    "emoji": "🐍",
+    "category": "animals-nature",
+    "file": "emoji/snake.png"
+  },
+  {
+    "slug": "dragon-face",
+    "name": "龙头",
+    "emoji": "🐲",
+    "category": "animals-nature",
+    "file": "emoji/dragon-face.png"
+  },
+  {
+    "slug": "dragon",
+    "name": "龙",
+    "emoji": "🐉",
+    "category": "animals-nature",
+    "file": "emoji/dragon.png"
+  },
+  {
+    "slug": "sauropod",
+    "name": "蜥脚类恐龙",
+    "emoji": "🦕",
+    "category": "animals-nature",
+    "file": "emoji/sauropod.png"
+  },
+  {
+    "slug": "t-rex",
+    "name": "霸王龙",
+    "emoji": "🦖",
+    "category": "animals-nature",
+    "file": "emoji/t-rex.png"
+  },
+  {
+    "slug": "spouting-whale",
+    "name": "喷水鲸鱼",
+    "emoji": "🐳",
+    "category": "animals-nature",
+    "file": "emoji/spouting-whale.png"
+  },
+  {
+    "slug": "whale",
+    "name": "鲸鱼",
+    "emoji": "🐋",
+    "category": "animals-nature",
+    "file": "emoji/whale.png"
+  },
+  {
+    "slug": "dolphin",
+    "name": "海豚",
+    "emoji": "🐬",
+    "category": "animals-nature",
+    "file": "emoji/dolphin.png"
+  },
+  {
+    "slug": "orca",
+    "name": "虎鲸",
+    "emoji": "🫍",
+    "category": "animals-nature",
+    "file": "emoji/orca.png"
+  },
+  {
+    "slug": "seal",
+    "name": "海豹",
+    "emoji": "🦭",
+    "category": "animals-nature",
+    "file": "emoji/seal.png"
+  },
+  {
+    "slug": "fish",
+    "name": "鱼",
+    "emoji": "🐟",
+    "category": "animals-nature",
+    "file": "emoji/fish.png"
+  },
+  {
+    "slug": "tropical-fish",
+    "name": "热带鱼",
+    "emoji": "🐠",
+    "category": "animals-nature",
+    "file": "emoji/tropical-fish.png"
+  },
+  {
+    "slug": "blowfish",
+    "name": "河豚",
+    "emoji": "🐡",
+    "category": "animals-nature",
+    "file": "emoji/blowfish.png"
+  },
+  {
+    "slug": "shark",
+    "name": "鲨鱼",
+    "emoji": "🦈",
+    "category": "animals-nature",
+    "file": "emoji/shark.png"
+  },
+  {
+    "slug": "octopus",
+    "name": "章鱼",
+    "emoji": "🐙",
+    "category": "animals-nature",
+    "file": "emoji/octopus.png"
+  },
+  {
+    "slug": "spiral-shell",
+    "name": "海螺",
+    "emoji": "🐚",
+    "category": "animals-nature",
+    "file": "emoji/spiral-shell.png"
+  },
+  {
+    "slug": "coral",
+    "name": "珊瑚",
+    "emoji": "🪸",
+    "category": "animals-nature",
+    "file": "emoji/coral.png"
+  },
+  {
+    "slug": "jellyfish",
+    "name": "水母",
+    "emoji": "🪼",
+    "category": "animals-nature",
+    "file": "emoji/jellyfish.png"
+  },
+  {
+    "slug": "crab",
+    "name": "螃蟹",
+    "emoji": "🦀",
+    "category": "animals-nature",
+    "file": "emoji/crab.png"
+  },
+  {
+    "slug": "lobster",
+    "name": "龙虾",
+    "emoji": "🦞",
+    "category": "animals-nature",
+    "file": "emoji/lobster.png"
+  },
+  {
+    "slug": "shrimp",
+    "name": "虾",
+    "emoji": "🦐",
+    "category": "animals-nature",
+    "file": "emoji/shrimp.png"
+  },
+  {
+    "slug": "squid",
+    "name": "鱿鱼",
+    "emoji": "🦑",
+    "category": "animals-nature",
+    "file": "emoji/squid.png"
+  },
+  {
+    "slug": "oyster",
+    "name": "牡蛎",
+    "emoji": "🦪",
+    "category": "animals-nature",
+    "file": "emoji/oyster.png"
+  },
+  {
+    "slug": "snail",
+    "name": "蜗牛",
+    "emoji": "🐌",
+    "category": "animals-nature",
+    "file": "emoji/snail.png"
+  },
+  {
+    "slug": "butterfly",
+    "name": "蝴蝶",
+    "emoji": "🦋",
+    "category": "animals-nature",
+    "file": "emoji/butterfly.png"
+  },
+  {
+    "slug": "bug",
+    "name": "毛毛虫",
+    "emoji": "🐛",
+    "category": "animals-nature",
+    "file": "emoji/bug.png"
+  },
+  {
+    "slug": "ant",
+    "name": "蚂蚁",
+    "emoji": "🐜",
+    "category": "animals-nature",
+    "file": "emoji/ant.png"
+  },
+  {
+    "slug": "honeybee",
+    "name": "蜜蜂",
+    "emoji": "🐝",
+    "category": "animals-nature",
+    "file": "emoji/honeybee.png"
+  },
+  {
+    "slug": "beetle",
+    "name": "甲虫",
+    "emoji": "🪲",
+    "category": "animals-nature",
+    "file": "emoji/beetle.png"
+  },
+  {
+    "slug": "lady-beetle",
+    "name": "瓢虫",
+    "emoji": "🐞",
+    "category": "animals-nature",
+    "file": "emoji/lady-beetle.png"
+  },
+  {
+    "slug": "cricket",
+    "name": "蟋蟀",
+    "emoji": "🦗",
+    "category": "animals-nature",
+    "file": "emoji/cricket.png"
+  },
+  {
+    "slug": "cockroach",
+    "name": "蟑螂",
+    "emoji": "🪳",
+    "category": "animals-nature",
+    "file": "emoji/cockroach.png"
+  },
+  {
+    "slug": "spider",
+    "name": "蜘蛛",
+    "emoji": "🕷️",
+    "category": "animals-nature",
+    "file": "emoji/spider.png"
+  },
+  {
+    "slug": "spider-web",
+    "name": "蜘蛛网",
+    "emoji": "🕸️",
+    "category": "animals-nature",
+    "file": "emoji/spider-web.png"
+  },
+  {
+    "slug": "scorpion",
+    "name": "蝎子",
+    "emoji": "🦂",
+    "category": "animals-nature",
+    "file": "emoji/scorpion.png"
+  },
+  {
+    "slug": "mosquito",
+    "name": "蚊子",
+    "emoji": "🦟",
+    "category": "animals-nature",
+    "file": "emoji/mosquito.png"
+  },
+  {
+    "slug": "fly",
+    "name": "苍蝇",
+    "emoji": "🪰",
+    "category": "animals-nature",
+    "file": "emoji/fly.png"
+  },
+  {
+    "slug": "worm",
+    "name": "蠕虫",
+    "emoji": "🪱",
+    "category": "animals-nature",
+    "file": "emoji/worm.png"
+  },
+  {
+    "slug": "microbe",
+    "name": "微生物",
+    "emoji": "🦠",
+    "category": "animals-nature",
+    "file": "emoji/microbe.png"
+  },
+  {
+    "slug": "bouquet",
+    "name": "花束",
+    "emoji": "💐",
+    "category": "animals-nature",
+    "file": "emoji/bouquet.png"
+  },
+  {
+    "slug": "cherry-blossom",
+    "name": "樱花",
+    "emoji": "🌸",
+    "category": "animals-nature",
+    "file": "emoji/cherry-blossom.png"
+  },
+  {
+    "slug": "white-flower",
+    "name": "白花",
+    "emoji": "💮",
+    "category": "animals-nature",
+    "file": "emoji/white-flower.png"
+  },
+  {
+    "slug": "lotus",
+    "name": "莲花",
+    "emoji": "🪷",
+    "category": "animals-nature",
+    "file": "emoji/lotus.png"
+  },
+  {
+    "slug": "rosette",
+    "name": "花环",
+    "emoji": "🏵️",
+    "category": "animals-nature",
+    "file": "emoji/rosette.png"
+  },
+  {
+    "slug": "rose",
+    "name": "玫瑰",
+    "emoji": "🌹",
+    "category": "animals-nature",
+    "file": "emoji/rose.png"
+  },
+  {
+    "slug": "wilted-flower",
+    "name": "枯萎玫瑰",
+    "emoji": "🥀",
+    "category": "animals-nature",
+    "file": "emoji/wilted-flower.png"
+  },
+  {
+    "slug": "hibiscus",
+    "name": "木槿花",
+    "emoji": "🌺",
+    "category": "animals-nature",
+    "file": "emoji/hibiscus.png"
+  },
+  {
+    "slug": "sunflower",
+    "name": "向日葵",
+    "emoji": "🌻",
+    "category": "animals-nature",
+    "file": "emoji/sunflower.png"
+  },
+  {
+    "slug": "blossom",
+    "name": "小黄花",
+    "emoji": "🌼",
+    "category": "animals-nature",
+    "file": "emoji/blossom.png"
+  },
+  {
+    "slug": "tulip",
+    "name": "郁金香",
+    "emoji": "🌷",
+    "category": "animals-nature",
+    "file": "emoji/tulip.png"
+  },
+  {
+    "slug": "hyacinth",
+    "name": "风信子",
+    "emoji": "🪻",
+    "category": "animals-nature",
+    "file": "emoji/hyacinth.png"
+  },
+  {
+    "slug": "seedling",
+    "name": "幼苗",
+    "emoji": "🌱",
+    "category": "animals-nature",
+    "file": "emoji/seedling.png"
+  },
+  {
+    "slug": "potted-plant",
+    "name": "盆栽",
+    "emoji": "🪴",
+    "category": "animals-nature",
+    "file": "emoji/potted-plant.png"
+  },
+  {
+    "slug": "evergreen-tree",
+    "name": "常青树",
+    "emoji": "🌲",
+    "category": "animals-nature",
+    "file": "emoji/evergreen-tree.png"
+  },
+  {
+    "slug": "deciduous-tree",
+    "name": "落叶树",
+    "emoji": "🌳",
+    "category": "animals-nature",
+    "file": "emoji/deciduous-tree.png"
+  },
+  {
+    "slug": "palm-tree",
+    "name": "棕榈树",
+    "emoji": "🌴",
+    "category": "animals-nature",
+    "file": "emoji/palm-tree.png"
+  },
+  {
+    "slug": "cactus",
+    "name": "仙人掌",
+    "emoji": "🌵",
+    "category": "animals-nature",
+    "file": "emoji/cactus.png"
+  },
+  {
+    "slug": "sheaf-of-rice",
+    "name": "稻穗",
+    "emoji": "🌾",
+    "category": "animals-nature",
+    "file": "emoji/sheaf-of-rice.png"
+  },
+  {
+    "slug": "herb",
+    "name": "草药",
+    "emoji": "🌿",
+    "category": "animals-nature",
+    "file": "emoji/herb.png"
+  },
+  {
+    "slug": "shamrock",
+    "name": "三叶草",
+    "emoji": "☘️",
+    "category": "animals-nature",
+    "file": "emoji/shamrock.png"
+  },
+  {
+    "slug": "four-leaf-clover",
+    "name": "四叶草",
+    "emoji": "🍀",
+    "category": "animals-nature",
+    "file": "emoji/four-leaf-clover.png"
+  },
+  {
+    "slug": "maple-leaf",
+    "name": "枫叶",
+    "emoji": "🍁",
+    "category": "animals-nature",
+    "file": "emoji/maple-leaf.png"
+  },
+  {
+    "slug": "fallen-leaf",
+    "name": "落叶",
+    "emoji": "🍂",
+    "category": "animals-nature",
+    "file": "emoji/fallen-leaf.png"
+  },
+  {
+    "slug": "leaf-fluttering-in-wind",
+    "name": "风中飘叶",
+    "emoji": "🍃",
+    "category": "animals-nature",
+    "file": "emoji/leaf-fluttering-in-wind.png"
+  },
+  {
+    "slug": "empty-nest",
+    "name": "空巢",
+    "emoji": "🪹",
+    "category": "animals-nature",
+    "file": "emoji/empty-nest.png"
+  },
+  {
+    "slug": "nest-with-eggs",
+    "name": "鸟巢蛋",
+    "emoji": "🪺",
+    "category": "animals-nature",
+    "file": "emoji/nest-with-eggs.png"
+  },
+  {
+    "slug": "mushroom",
+    "name": "蘑菇",
+    "emoji": "🍄",
+    "category": "animals-nature",
+    "file": "emoji/mushroom.png"
+  },
+  {
+    "slug": "leafless-tree",
+    "name": "枯树",
+    "emoji": "🪾",
+    "category": "animals-nature",
+    "file": "emoji/leafless-tree.png"
+  },
+  {
+    "slug": "grapes",
+    "name": "葡萄",
+    "emoji": "🍇",
+    "category": "food-fruit",
+    "file": "emoji/grapes.png"
+  },
+  {
+    "slug": "melon",
+    "name": "甜瓜",
+    "emoji": "🍈",
+    "category": "food-fruit",
+    "file": "emoji/melon.png"
+  },
+  {
+    "slug": "watermelon",
+    "name": "西瓜",
+    "emoji": "🍉",
+    "category": "food-fruit",
+    "file": "emoji/watermelon.png"
+  },
+  {
+    "slug": "tangerine",
+    "name": "橘子",
+    "emoji": "🍊",
+    "category": "food-fruit",
+    "file": "emoji/tangerine.png"
+  },
+  {
+    "slug": "lemon",
+    "name": "柠檬",
+    "emoji": "🍋",
+    "category": "food-fruit",
+    "file": "emoji/lemon.png"
+  },
+  {
+    "slug": "lime",
+    "name": "青柠",
+    "emoji": "🍋‍🟩",
+    "category": "food-fruit",
+    "file": "emoji/lime.png"
+  },
+  {
+    "slug": "banana",
+    "name": "香蕉",
+    "emoji": "🍌",
+    "category": "food-fruit",
+    "file": "emoji/banana.png"
+  },
+  {
+    "slug": "pineapple",
+    "name": "菠萝",
+    "emoji": "🍍",
+    "category": "food-fruit",
+    "file": "emoji/pineapple.png"
+  },
+  {
+    "slug": "mango",
+    "name": "芒果",
+    "emoji": "🥭",
+    "category": "food-fruit",
+    "file": "emoji/mango.png"
+  },
+  {
+    "slug": "red-apple",
+    "name": "红苹果",
+    "emoji": "🍎",
+    "category": "food-fruit",
+    "file": "emoji/red-apple.png"
+  },
+  {
+    "slug": "green-apple",
+    "name": "青苹果",
+    "emoji": "🍏",
+    "category": "food-fruit",
+    "file": "emoji/green-apple.png"
+  },
+  {
+    "slug": "pear",
+    "name": "梨",
+    "emoji": "🍐",
+    "category": "food-fruit",
+    "file": "emoji/pear.png"
+  },
+  {
+    "slug": "peach",
+    "name": "桃子",
+    "emoji": "🍑",
+    "category": "food-fruit",
+    "file": "emoji/peach.png"
+  },
+  {
+    "slug": "cherries",
+    "name": "樱桃",
+    "emoji": "🍒",
+    "category": "food-fruit",
+    "file": "emoji/cherries.png"
+  },
+  {
+    "slug": "strawberry",
+    "name": "草莓",
+    "emoji": "🍓",
+    "category": "food-fruit",
+    "file": "emoji/strawberry.png"
+  },
+  {
+    "slug": "blueberries",
+    "name": "蓝莓",
+    "emoji": "🫐",
+    "category": "food-fruit",
+    "file": "emoji/blueberries.png"
+  },
+  {
+    "slug": "kiwi-fruit",
+    "name": "猕猴桃",
+    "emoji": "🥝",
+    "category": "food-fruit",
+    "file": "emoji/kiwi-fruit.png"
+  },
+  {
+    "slug": "tomato",
+    "name": "番茄",
+    "emoji": "🍅",
+    "category": "food-fruit",
+    "file": "emoji/tomato.png"
+  },
+  {
+    "slug": "olive",
+    "name": "橄榄",
+    "emoji": "🫒",
+    "category": "food-fruit",
+    "file": "emoji/olive.png"
+  },
+  {
+    "slug": "coconut",
+    "name": "椰子",
+    "emoji": "🥥",
+    "category": "food-fruit",
+    "file": "emoji/coconut.png"
+  }
+]

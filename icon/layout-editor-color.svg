@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <linearGradient id="layoutEditorGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E879F9"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect x="3.5" y="3.5" width="13" height="13" rx="2" fill="url(#layoutEditorGrad)"/>
+  <path d="M9 4.5v11M4.5 10H9" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M13 20.5l5.8-5.8 2 2-5.8 5.8-2.8.8z" fill="url(#layoutEditorGrad)"/>
+</svg>

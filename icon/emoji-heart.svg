@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <linearGradient id="heartGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FB7185"/>
+      <stop offset="1" stop-color="#E11D48"/>
+    </linearGradient>
+  </defs>
+  <path d="M12 21s-7.5-4.7-10-9.2C.6 8.9 2 5.5 5.2 5.1c2-.3 3.8.7 4.8 2.1l2 2.8 2-2.8c1-1.4 2.8-2.4 4.8-2.1 3.2.4 4.6 3.8 3.2 6.7C19.5 16.3 12 21 12 21z" fill="url(#heartGrad)"/>
+</svg>

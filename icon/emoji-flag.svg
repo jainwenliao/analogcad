@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <linearGradient id="flagGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FCA5A5"/>
+      <stop offset="1" stop-color="#DC2626"/>
+    </linearGradient>
+  </defs>
+  <path d="M6 3.5v17" stroke="#64748B" stroke-width="2" stroke-linecap="round"/>
+  <path d="M6 4.5h11l-2 3.5 2 3.5H6z" fill="url(#flagGrad)"/>
+</svg>

@@ -1,0 +1,4 @@
+include README.md
+recursive-include icon *.svg
+recursive-include icon/emoji *.png
+recursive-include icon/emoji *.json

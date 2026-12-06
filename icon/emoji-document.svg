@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <linearGradient id="docGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#93C5FD"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <path d="M6 2.5h8.2L19 7.3V20c0 .8-.7 1.5-1.5 1.5h-11C5.7 21.5 5 20.8 5 20V4C5 3.2 5.3 2.5 6 2.5z" fill="url(#docGrad)"/>
+  <path d="M14.2 2.5V7.3H19" fill="#DBEAFE"/>
+  <path d="M8 11.5h8M8 14.5h8M8 17.5h5" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/>
+</svg>
