@@ -34,7 +34,7 @@ class JwWelcomePage(QWidget):
         layout.addSpacing(2)
 
         section_header = QHBoxLayout()
-        section_title = QLabel("Workspace modules")
+        section_title = QLabel("Workflow Modules")
         section_title.setObjectName("welcome_section_title")
         section_header.addWidget(section_title)
         section_header.addStretch()
@@ -127,20 +127,20 @@ class JwWelcomePage(QWidget):
         left = QVBoxLayout()
         left.setSpacing(10)
 
-        badge = QLabel("ANALOG DESIGN WORKSPACE")
+        badge = QLabel("ANALOG DESIGN WORKSPACEFLOW")
         badge.setObjectName("welcome_hero_badge")
         badge.setFixedSize(198, 26)
         badge.setAlignment(Qt.AlignCenter)
         left.addWidget(badge)
 
-        title = QLabel("Welcome to Analog CAD\nYour analog design workspace.")
+        title = QLabel("Welcome to Analog CAD\nYour analog design Assistant")
         title.setObjectName("welcome_hero_title")
         title.setWordWrap(True)
         left.addWidget(title)
 
         subtitle = QLabel(
-            "Capture designs, review layout, extract parasitics and run "
-            "regressions — with an AI assistant alongside."
+            "\u201cEfficiency is doing things right; effectiveness is doing the "
+            "right things"
         )
         subtitle.setObjectName("welcome_hero_subtitle")
         subtitle.setWordWrap(True)

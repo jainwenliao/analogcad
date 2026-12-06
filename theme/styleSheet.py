@@ -297,6 +297,10 @@ class JwStyleSheetBuilder:
             }}
             QRadioButton::indicator:checked {{
                 background-color: {t.accent};
+                /* 保持与未选中态相同的 18px 外框（10px 内容 + 4px 边框），
+                   否则选中后指示器变大会挤压文字，导致长文本被截断。 */
+                width: 10px;
+                height: 10px;
                 border: 4px solid {t.accent_soft};
             }}
             QRadioButton::indicator:disabled {{

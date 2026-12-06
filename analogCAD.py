@@ -276,7 +276,7 @@ class JwAnalogCadApp(QMainWindow):
             "pex",
             "PEX",
             self.create_pex_page,
-            icon_name="pex-color",
+            icon_name="emoji-fire",
             tooltip="Post-layout parasitic extraction",
             section="verify_rc",
         )
@@ -363,6 +363,8 @@ class JwAnalogCadApp(QMainWindow):
         return page
 
     def create_pex_page(self):
+        from vir.pv_rc.pex import JwPexPage
+
         return JwPexPage(ws=self.ws, parent=self)
 
     def create_schematic_page(self):

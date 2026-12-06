@@ -1,6 +1,6 @@
 # AnalogCAD
 
-基于 PyQt5 的模拟电路 CAD 辅助工具。
+基于 PyQt5 的模拟电路 CAD 辅助工具，包含 PEX 流程、任务监控、日志查看和 README 预览等功能。
 
 ## 安装
 
@@ -30,8 +30,19 @@ python analogCAD.py
 
 ## 表情图标
 
-`icon/emoji/` 中存放从 haoemoji.com 整理的动物与自然、水果彩色 Emoji 图标（PNG），
-以及对应的 `manifest.json` 名称映射。可通过 `scripts/download_haoemoji_icons.py` 重新生成。
+`icon/` 根目录下包含 `emoji-nature-*.png` 与 `emoji-fruit-*.png` 两组彩色 Emoji 图标，
+`icon/emoji/` 中保留按网站 slug 命名的版本及 `manifest.json` 映射。
+可通过 `scripts/download_haoemoji_icons.py` 重新生成；许可证见 `icon/twemoji-LICENSE.txt`。
+
+## 示例脚本
+
+`scripts/demo_job_monitor.py` 可用于预览任务监控组件：
+
+```bash
+python scripts/demo_job_monitor.py
+```
+
+更多说明见 `docs/job_monitor_ai_brief.md`。
 
 ## 可选依赖
 
